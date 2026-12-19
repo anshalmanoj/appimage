@@ -1,0 +1,1 @@
+# AVADRA AppImage
